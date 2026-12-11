@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Giornino Support</title>
+<style>:root { --ground: #f4f0e8; --ink: #1c1a17; --muted: #655e53; --line: #ddd5c8; --accent: #a34b16; }
+@media (prefers-color-scheme: dark) {
+  :root { --ground: #141311; --ink: #f2ede4; --muted: #a9a194; --line: #36322d; --accent: #f0a04b; }
+}
+body { margin: 0; background: var(--ground); color: var(--ink);
+  font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+main, footer { max-width: 40rem; margin: 0 auto; padding: 2.5rem 1.25rem; }
+footer { padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9375rem; }
+h1, h2, h3 { line-height: 1.25; }
+h1 { font-size: 2rem; margin: 0 0 1rem; }
+h2 { font-size: 1.375rem; margin: 2.25rem 0 0.5rem; }
+h3 { font-size: 1.0625rem; margin: 1.75rem 0 0.25rem; }
+a { color: var(--accent); text-underline-offset: 0.15em; }
+a[aria-current] { color: inherit; text-decoration: none; font-weight: 600; }
+li + li { margin-top: 0.25rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Giornino Support</h1>
+<p>Questions, problems or ideas? Email <a href="mailto:contact.sundial.app@gmail.com">contact.sundial.app@gmail.com</a> with your Giornino version (shown under About), your device model and its system version. Please don't send event titles, Notes, Timeline titles, calendar details or photos unless they're needed to explain the problem.</p>
+<p>You can also report a bug or suggest a feature at <a href="https://github.com/kingga/giornino-public/issues">the public issue tracker</a>, if you have a GitHub account. Everything posted there is public, so email for anything private.</p>
+<h2>Questions</h2>
+<h3>Where are my events stored?</h3>
+<p>Only on your device, and so are your Notes, Timelines and Categories. Giornino has no account or cloud sync. If you add an event to a calendar that syncs, such as iCloud or Google, that calendar's account uploads the entry (see Calendars below).</p>
+<h3>How do I move my events to a new device?</h3>
+<p>Your events, Notes, Timelines and Categories move with your device's backup or transfer (iCloud Backup or Quick Start on iPhone and iPad; Google backup or phone-to-phone transfer on Android), if Giornino is included in it.</p>
+<h3>How do Upcoming and Past work?</h3>
+<p>The date decides it. An event is upcoming until its date passes, and past from then on; an all-day event dated today stays upcoming through the day, and an event that repeats stays upcoming while it has a next date. On the Events tab, choose All, Upcoming or Past. When dates pass, a card above the list names them until you dismiss it. It leaves out archived events and dates that had already passed when you set them.</p>
+<h3>What does archiving do?</h3>
+<p>It moves an event, with its Note, to Archived, out of the way. An event that repeats stops where it is, with its history, and its Reminders pause; restoring it adds the dates that passed meanwhile to its history. Open Archived with the box icon at the top of the home screen; you can restore or delete the event there. Recently Deleted is at the bottom of Archived. An archived event stays in its Timelines, marked as Archived, but can't be newly added to one.</p>
+<h3>Can I get back an event I deleted?</h3>
+<p>Yes, for 7 days. Tap Undo just after deleting, or later open Archived with the box icon at the top of the home screen, then Recently Deleted at the bottom, and restore it. It comes back with its Note, photo, Categories and Timeline places, leaving out any Category or Timeline you deleted meanwhile. An event that repeats comes back with all its dates and their Notes.</p>
+<p>An event deleted from Archived goes back to Archived. If it wasn't archived and you already have 5 events on Free Giornino, you can restore it to Archived instead, or make room first.</p>
+<p>After 7 days Giornino removes it for good, the next time you open or return to the app. You can also remove it sooner with Delete Permanently or Delete All, which ask you to confirm. Once it's removed for good, Giornino can't bring it back.</p>
+<h3>Why isn't my widget up to date?</h3>
+<p>Your device decides when widgets refresh. On Android, allowing Alarms &amp; reminders helps widgets for timed events change on time. If a widget still looks wrong, open Giornino.</p>
+<h3>What happens if I delete Giornino?</h3>
+<p>Its events, Notes, Timelines, Categories and photos are removed from your device. Backups you've already made may still contain them, depending on your settings.</p>
+<h2>Repeating events</h2>
+<h3>How do I make an event repeat?</h3>
+<p>Make or edit an event and tap Repeats. Choose how often (every so many hours, days, weeks, months or years; on one or more days of the week; on a day or weekday of the month; or once a year on a weekday such as the fourth Thursday of November) and, if you like, a date for it to end. When a date passes, Giornino adds the next one. Repeating events are part of Free Giornino and count as one event towards its limit of 5, however many dates they have.</p>
+<h3>What is kept of the dates that have passed?</h3>
+<p>A repeating event keeps a History: each past date with its own title and Note. Open the event and tap History to look back; the Note you write carries forward to the next date. Archiving pauses a repeating event, and restoring it carries on.</p>
+<h3>Can I stop or change how an event repeats?</h3>
+<p>Edit the event and tap Repeats to change how often it repeats, or to set an end date. Dates already in its History stay. Deleting the event moves all its dates, with their Notes, to Recently Deleted, where you can restore them for 7 days.</p>
+<h2>Notes</h2>
+<h3>What is a Note?</h3>
+<p>Text you keep with an event, such as plans, a packing list or links. Each event can have one. Notes are part of Free Giornino.</p>
+<h3>How do I add or change a Note?</h3>
+<p>Open the event and tap its Note, under the countdown, or beside it when the screen is wider than it is tall. If there isn't one yet, tap Add a note. At twice the usual text size or larger, tap the Note button beside Edit instead. What you write there is saved as you go. When the screen is wider than it is tall, you can hide the Note, and show it again, with the handle at its edge.</p>
+<p>You can also tap the Note row while making or editing an event. The Note is then saved when you tap Save, and if you've changed it, closing the editor first asks whether to discard your changes.</p>
+<h3>What can I put in a Note?</h3>
+<p>Text with headings, subheadings, bold, italic, underline and strikethrough, checklists, bulleted lists and numbered lists. Tap a checklist item's box to tick it. Pasted text comes in without its formatting.</p>
+<h3>How do links work?</h3>
+<p>Web addresses that start with http://, https:// or www., or whose site name ends in .com, .net, .org, .nz, .au or .uk, become links when you paste them, or once you type a space or a new line after them. With the keyboard hidden, tap a link to open it.</p>
+<h3>How do I delete a Note?</h3>
+<p>Clear all its text. Deleting an event takes its Note with it to Recently Deleted, so restoring the event within 7 days brings both back. An event that repeats has a Note for each date, and they all go with it.</p>
+<h3>Do Notes show on widgets or in Reminders?</h3>
+<p>No.</p>
+<h2>Timelines</h2>
+<h3>What is a Timeline?</h3>
+<p>A title with the events you choose under it, shown in date order with the time between them. Upcoming and past events can share one, an event can be in several, and a Today marker parts past from future.</p>
+<h3>How do I make one?</h3>
+<p>Timelines need Giornino Pro or the free 3-day Trial (see below). Open the Timelines tab and tap New Timeline. Give it a title, tap Add Events to choose from your events or New Event to make one, then tap Save. A new event made there counts towards Free Giornino's limit, and is kept even if you cancel the Timeline.</p>
+<h3>How do I change or delete a Timeline?</h3>
+<p>Open it. Edit, at the top, renames it and removes events, Add Events adds more, and Delete deletes it. Only adding events needs Pro or a trial. Deleting a Timeline never deletes its events, and Undo shows for a few seconds afterwards.</p>
+<h3>What happens if I delete an event that's in a Timeline?</h3>
+<p>The event leaves them and goes to Recently Deleted, and the Timelines stay. Restoring it within 7 days, with Undo or from Recently Deleted, puts it back in them.</p>
+<h3>Do Timelines have widgets or Reminders?</h3>
+<p>No. The events in them keep their own.</p>
+<h2>Categories</h2>
+<h3>What is a Category?</h3>
+<p>A coloured label you give events, such as Birthday or Work. An event can have any number of Categories, or none, and a Category stays even when no event has it. A Timeline can include a Category, and then shows every event that has it. Categories aren't shown on widgets or in Reminders.</p>
+<h3>How do I make or change one?</h3>
+<p>Creating, renaming and recolouring Categories need Giornino Pro or the free 3-day Trial (see below). Edit an event, tap Categories, then New Category to give it a title and colour. Titles are up to 24 characters, and two Categories can't share a title, whatever the capital letters.</p>
+<h3>How do I put a Category on an event?</h3>
+<p>Edit the event, tap Categories and tick the ones you want. This needs no Pro, and neither does filtering your events by them on the home screen, so you can use the Categories you already have after the Trial ends.</p>
+<h3>What happens if I delete a Category?</h3>
+<p>Giornino first tells you how many events and Timelines have it. If you go ahead, it's taken off them and the events and Timelines stay. Deleting a Category never needs Pro.</p>
+<h2>Calendars</h2>
+<h3>How do I add an event to my calendar?</h3>
+<p>Edit the event, turn on Add to calendar, choose a calendar that can be edited, and save. The first time, Giornino asks for calendar access. The title, date, time, time zone and repeat rule go into the entry; the emoji, colour, photo and Note stay in Giornino. A new timed entry lasts one hour. For a title with parts that change from date to date, Giornino suggests a calendar title without them, which you can change. Events that repeat by the hour can't be added.</p>
+<h3>How do I import from my calendar?</h3>
+<p>Add a new event from the Events tab and tap Import from calendar. Giornino lists entries in the next 12 months, one row for a repeating one; search to reach about 4 years either way, past entries included. Tick what you want and tap Import. A repeating entry that began in the past comes with its History. If Giornino can't show how an entry repeats, it imports its next date only, and says so. Imported events have Remind me off. Free Giornino's limit of 5 events applies.</p>
+<h3>How do I stop some entries being offered?</h3>
+<p>Tap Exclusions on the import screen. You can leave out whole calendars, titles containing words you enter, entries that repeat weekly or more often, and invitations you declined. Swipe an entry in the list to never suggest it. Show excluded reveals what is left out, and Allow offers an entry again.</p>
+<h3>What happens when I edit a linked event?</h3>
+<p>Changes to an entry Giornino added are written to it. For an imported entry, Giornino asks &quot;Update the calendar entry too?&quot; first. An entry that can't be edited, such as a birthday, holiday, subscription or someone else's invitation, is never written; changes in the calendar still come to you.</p>
+<p>Changing the title of a repeating entry changes it for all its dates. Changing the date or repeat of a repeating event that has past dates keeps the past ones in your calendar:</p>
+<ul>
+<li>For an entry Giornino added, Giornino removes its upcoming dates and adds a new entry, so anything you added to those dates in your calendar app, and dates you moved there, are lost.</li>
+<li>For an imported entry, Giornino changes &quot;this and future events&quot;, keeping the entry's notes, location, alerts and length. Where that would lose something, or the event stops repeating or changes between all-day and timed, the new date or repeat stays in Giornino, and Giornino tells you.</li>
+</ul>
+<h3>What if I change something in my calendar?</h3>
+<p>When you open or return to Giornino, a card above the list says what changed. Tap Review to see each event's old and new details. Use calendar's takes the change; Keep Giornino's writes the event back where the entry can be edited (an imported repeating entry may keep its own date and repeat, so none of its details are lost), and otherwise dismisses the change; Unlink ends the link. Until you choose, the event, its widgets and Reminders stay as they were. If an entry was deleted, choose Delete Event or Keep and unlink.</p>
+<p>A single date of a repeating entry that your calendar moved or cancelled is shown there too. Keep Giornino's only dismisses it, and leaves your calendar as it is. A date can move anywhere between the dates either side of it; a move beyond them shows as a cancellation that says where it went. If you take a cancellation, what you had on that date in Giornino, such as its Note, is kept and returns if your calendar puts the date back.</p>
+<h3>Does the calendar behave differently on Android?</h3>
+<p>In these ways:</p>
+<ul>
+<li>On Android, Giornino asks for the Calendar permission. On iPhone and iPad, it needs Full Access to Calendars.</li>
+<li>When you change the date or repeat of an imported series with past dates, iPhone and iPad keep upcoming dates you moved in your calendar where you moved them, and after a change of date or time they may also take the series' alerts. The change stays in Giornino if the next date was changed in your calendar or an upcoming date was cancelled, because the cancelled date would come back.</li>
+<li>Android would lose such moved dates and bring cancelled ones back, so there the change stays in Giornino if any upcoming date was moved, cancelled or otherwise changed in your calendar, and also if the series ends after a number of times.</li>
+<li>iPhone and iPad calendars don't list cancelled dates, so Giornino works them out from the dates a series still has. Android calendars list them.</li>
+<li>In an Android calendar that doesn't sync, Giornino can only be sure an entry is the same one while its title or date still matches what it last saw. If you change only one in your calendar app, Giornino doesn't write to the entry or remove it until you have reviewed the change. If you change both, it shows the entry as deleted, and neither Delete Event nor Keep and unlink touches the entry.</li>
+</ul>
+<h3>What happens to the calendar entry if I delete or archive an event?</h3>
+<p>Deleting an event removes an entry Giornino added (for a repeating one, upcoming dates only), and restoring the event adds it back. An imported entry is never removed. Archiving leaves the entry and pauses checking. Turning off Add to calendar for an entry Giornino added asks whether to remove it.</p>
+<h3>Why is my calendar link paused?</h3>
+<p>Giornino no longer has calendar access. Your events stay as they are. Tap Open Settings under the calendar option and allow access: Full Access on iPhone and iPad, the Calendar permission on Android. The links then carry on.</p>
+<h3>What happens to links on a new device?</h3>
+<p>Giornino looks for each entry again by its title and date. Where it can't find one, it unlinks the event, leaves it as it is and tells you once.</p>
+<h2>Reminders</h2>
+<h3>When do Reminders come?</h3>
+<p>Remind me is on for every new event that counts down. Giornino reminds you on the day: at 8:00 am wherever you are for an all-day event, or at the moment itself for a timed event. You can add one Early Reminder too: 1 day, 2 days or 1 week before an all-day event, or 15 minutes, 1 hour, 1 day or 1 week before a timed event. Events that count up from a past date have no Reminders.</p>
+<h3>Can a Reminder ring like an alarm?</h3>
+<p>Yes, on an iPhone with iOS 26 or later, and on Android. Edit a timed event, and under Remind me choose Alarm instead of Notification. It then rings at the event's time, even when your phone is silent, until you tap Stop, or Snooze to hear it again 9 minutes later. Every date of an event that repeats rings. The Early Reminder is still a notification. All-day events have no Alarm, and before iOS 26 the choice isn't shown.</p>
+<p>Giornino queues the soonest 100 Alarms; any beyond them come as an ordinary notification at the time. If you said no when Giornino asked to ring Alarms, tap Open Settings under &quot;Alarms are off for Giornino&quot; and allow them; until then the Reminder is a notification. On Android, allow Alarms &amp; reminders and, on Android 14 and later, full-screen notifications for Giornino there.</p>
+<h3>How do I turn Reminders off?</h3>
+<p>For one event, edit it and turn off Remind me. Archiving or deleting an event also cancels its Reminders. To stop them all, turn off notifications for Giornino in your device's settings: on iPhone or iPad, Settings, then Notifications, then Giornino; on Android, Giornino's app info, then Notifications.</p>
+<h3>Why didn't a Reminder arrive?</h3>
+<ul>
+<li>Check that Giornino may send notifications. If you said no when Giornino asked, edit an event that counts down and tap Open Settings under &quot;Notifications are off for Giornino&quot;. Once you turn notifications on and go back to Giornino, your Reminders come back without editing anything.</li>
+<li>On Android, allow Alarms &amp; reminders for Giornino (in Settings, under special app access) so Reminders arrive on time. Without it, Android may show one up to about an hour late.</li>
+<li>Do Not Disturb, a Focus or a notification summary can hold Reminders back or silence them. Allow Giornino in it if you want them straight away.</li>
+<li>On Android, battery settings that restrict Giornino can delay Reminders. If you force stop Giornino, Android cancels its Reminders until you open Giornino again.</li>
+<li>A Reminder whose time had already passed when you saved the event isn't shown.</li>
+<li>Opening Giornino sets up its Reminders again.</li>
+</ul>
+<h2>Giornino Pro</h2>
+<h3>What does Giornino Pro add?</h3>
+<p>Free Giornino keeps up to 5 events; archived events and those in Recently Deleted don't count. It has every other feature, widgets and Notes included, except creating Timelines and adding events to them, and creating, renaming and recolouring Categories. Giornino Pro is a single purchase that lets you keep as many events as you like and adds Timelines and Categories. See the <a href="../terms/">Terms of Use</a> for details.</p>
+<h3>Can I try Pro first?</h3>
+<p>On iPhone and iPad, yes: once, free, for 3 days. Open About in Giornino, tap Try Pro free, tap Try Pro free again to read what the Trial is, then tap Start free trial. It's also offered when you try to add a sixth event. The Trial includes Timelines and Categories. The days left show in About. Android has no Trial.</p>
+<h3>What happens when the Trial ends?</h3>
+<p>Every event, Timeline, Category and widget keeps working, and nothing is deleted or charged. Unless you buy Pro, you can't create Timelines or Categories, rename or recolour Categories, or add events to Timelines, and can't add events, or restore them to your list, until you have fewer than 5 that aren't archived. Reinstalling Giornino doesn't start the Trial again.</p>
+<h3>How do I get Pro back on a new device?</h3>
+<p>Sign in with the same Apple ID or Google account you bought it with, and open Giornino: Pro usually comes back by itself. If it doesn't, open About and tap Restore Purchases.</p>
+<h3>My purchase says &quot;Waiting for approval&quot;</h3>
+<p>The purchase is waiting for a parent or family organiser to approve it or for a payment to clear. Pro, or the trial you were starting, turns on by itself once it does; you don't need to keep Giornino open.</p>
+<h3>How do I redeem a code?</h3>
+<p>On iPhone or iPad, open About in Giornino and tap Redeem code. On Android, redeem it in the Google Play Store app: tap your profile picture, then Payments &amp; subscriptions, then Redeem code. If Pro isn't on when you go back to Giornino, open About and tap Restore Purchases.</p>
+<h3>How do I get a refund?</h3>
+<p>Refunds are handled by the store you bought from. On iPhone or iPad, use Apple's <a href="https://reportaproblem.apple.com">Report a Problem</a> page. On Android, see <a href="https://support.google.com/googleplay/answer/2479637">Google Play's refund help</a>. Your events stay as they are either way.</p>
+<p><a href="../privacy/">Privacy Policy</a> · <a href="../terms/">Terms of Use</a></p>
+</main>
+<footer>
+<nav aria-label="Giornino pages"><a href="../">Giornino</a> · <a href="../privacy/">Privacy Policy</a> · <a href="../terms/">Terms of Use</a> · <a href="../support/" aria-current="page">Support</a></nav>
+</footer>
+</body>
+</html>
